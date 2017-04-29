@@ -22,3 +22,4 @@ The subsystems are:
      B. Categorize all products.
      C. Create a record of all products in environment with necessary details such as price, tax rates, warranty, and depreciation rates.
      D. Associate every product with a vendor and a maintenance vendor for easy tracking.
+![](https://drive.google.com/open?id=0B_f3DaKjtiXTZGE5TEhycE43ajQ)
